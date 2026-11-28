@@ -39,7 +39,7 @@ Substitui planilhas por visibilidade operacional em tempo real: o que está para
 Plataforma de chamados em arquitetura multi-tenant, com isolamento entre organizações e privacidade de chamados garantidos no servidor.
 
 - **Controle de acesso e sessão:** convite por código, perfis Cliente e Agente (RBAC *fail-closed*), revogação de sessão por `tokenVersion` e rate limiting distribuído com fallback em memória
-- **Cobertura de ponta a ponta:** contratos validados com Zod, **267 testes unitários em 22 suítes** (Vitest) e **33 cenários E2E em 7 specs** (Cypress), além de *updates* otimistas que devolvem `409` em conflito de edição
+- **Cobertura de ponta a ponta:** contratos validados com Zod, **316 testes unitários em 25 suítes** (Vitest) e **33 cenários E2E em 7 specs** (Cypress), além de *updates* otimistas que devolvem `409` em conflito de edição
 - **Evolução arquitetural:** domínio multi-tenant iniciado em JavaScript e levado adiante no ManutFlow com TypeScript *strict* e RLS no banco
 
 `Next.js` · `JavaScript` · `Prisma` · `PostgreSQL` · `NextAuth.js` · `Zod` · `Vitest` · `Cypress`
