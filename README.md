@@ -14,7 +14,7 @@
     <a href="mailto:tharciosantos09@gmail.com"><img src="https://img.shields.io/badge/E--mail-57534E?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
   </p>
 
-  <p><sub>Busco estágio ou vaga júnior (front-end, back-end ou full stack) · BH e região metropolitana, híbrido ou remoto</sub></p>
+<p><sub>Busco estágio ou vaga júnior (front-end, back-end ou full stack) · BH e região metropolitana (presencial ou híbrido) ou remoto</sub></p>
 </div>
 
 ## Projetos em destaque
