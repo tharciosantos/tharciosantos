@@ -78,9 +78,9 @@ Gerenciador de links com perfil público compartilhável, front-end SPA e API RE
 
 <br/>
 
-- **[Portfólio Pessoal](https://tharcio-portfolio.vercel.app)** — estudos de caso interativos, tema claro/escuro, internacionalização PT/EN e 114 testes automatizados. `Next.js` · `TypeScript` · `Tailwind CSS` · `Vitest` · [Repositório](https://github.com/tharciosantos/meu-portfolio)
-- **[Lista de Mercado PWA](https://lista-mercado-sage.vercel.app/)** — aplicação *offline-first* (Service Worker) com autocategorização de 220 itens e exportação formatada para WhatsApp. `React` · `Vite` · `PWA` · `Tailwind CSS` · [Repositório](https://github.com/tharciosantos/lista-mercado)
-- **[Crypto Dashboard](https://crypto-dashboard-five-sandy.vercel.app/)** — painel financeiro com a API CoinGecko e *fallback* resiliente contra *rate limit*. `Next.js` · `React` · `Tailwind CSS` · [Repositório](https://github.com/tharciosantos/crypto-dashboard)
+- **[Portfólio Pessoal](https://tharcio-portfolio.vercel.app)**: estudos de caso interativos, tema claro/escuro, internacionalização PT/EN e 114 testes automatizados. `Next.js` · `TypeScript` · `Tailwind CSS` · `Vitest` · [Repositório](https://github.com/tharciosantos/meu-portfolio)
+- **[Lista de Mercado PWA](https://lista-mercado-sage.vercel.app/)**: aplicação *offline-first* (Service Worker) com autocategorização de 220 itens e exportação formatada para WhatsApp. `React` · `Vite` · `PWA` · `Tailwind CSS` · [Repositório](https://github.com/tharciosantos/lista-mercado)
+- **[Crypto Dashboard](https://crypto-dashboard-five-sandy.vercel.app/)**: painel financeiro com a API CoinGecko e *fallback* resiliente contra *rate limit*. `Next.js` · `React` · `Tailwind CSS` · [Repositório](https://github.com/tharciosantos/crypto-dashboard)
 
 </details>
 
@@ -94,6 +94,6 @@ Gerenciador de links com perfil público compartilhável, front-end SPA e API RE
 
 ## Formação e contato
 
-- **Formação:** Análise e Desenvolvimento de Sistemas — Anhanguera (5º semestre, conclusão prevista para jul/2027)
+- **Formação:** Análise e Desenvolvimento de Sistemas · Anhanguera (5º semestre, conclusão prevista para jul/2027)
 - **Localização:** Caeté, região metropolitana de Belo Horizonte (MG)
 - **Contato:** [tharciosantos09@gmail.com](mailto:tharciosantos09@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tharcio-santos-dev/) · [Portfólio](https://tharcio-portfolio.vercel.app)
