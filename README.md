@@ -1,10 +1,11 @@
 <div align="center">
   <h1>Tharcio Santos</h1>
-  <p><strong>Desenvolvedor Full Stack Júnior</strong></p>
+  <p><strong>Desenvolvedor de Software Full Stack</strong></p>
+  <p><code>TypeScript</code> · <code>React</code> · <code>Next.js</code> · <code>Node.js</code> · <code>PostgreSQL</code></p>
 
   <p>
-    Construo aplicações web com TypeScript, JavaScript, React, Next.js e Node.js — com controle de acesso, banco de dados relacional e testes automatizados.<br/>
-    Venho do suporte e manutenção de TI: diagnostico causas no dia a dia e transformo rotinas reais dessa área em sistemas confiáveis.
+    Construo aplicações web com controle de acesso, banco de dados relacional e testes automatizados.<br/>
+    Trago base de suporte técnico de TI e controle de manutenção no CCO para diagnosticar causas raiz e transformar rotinas reais em sistemas confiáveis.
   </p>
 
   <p>
@@ -14,7 +15,7 @@
     <a href="mailto:tharciosantos09@gmail.com"><img src="https://img.shields.io/badge/E--mail-57534E?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
   </p>
 
-  <p><sub>Busco estágio ou vaga júnior (front-end, back-end ou full stack) · BH e região metropolitana (presencial ou híbrido) ou remoto</sub></p>
+  <p><sub>Aberto a posições Júnior e Estágio · Presencial/híbrido em BH e região metropolitana, ou remoto</sub></p>
 </div>
 
 ## Projetos em destaque
@@ -77,7 +78,7 @@ Gerenciador de links com perfil público compartilhável, front-end SPA e API RE
 
 <br/>
 
-- **[Portfólio Pessoal](https://tharcio-portfolio.vercel.app)** — estudos de caso interativos, tema claro/escuro, internacionalização PT/EN e 110 testes automatizados. `Next.js` · `TypeScript` · `Tailwind CSS` · `Vitest` · [Repositório](https://github.com/tharciosantos/meu-portfolio)
+- **[Portfólio Pessoal](https://tharcio-portfolio.vercel.app)** — estudos de caso interativos, tema claro/escuro, internacionalização PT/EN e 114 testes automatizados. `Next.js` · `TypeScript` · `Tailwind CSS` · `Vitest` · [Repositório](https://github.com/tharciosantos/meu-portfolio)
 - **[Lista de Mercado PWA](https://lista-mercado-sage.vercel.app/)** — aplicação *offline-first* (Service Worker) com autocategorização de 220 itens e exportação formatada para WhatsApp. `React` · `Vite` · `PWA` · `Tailwind CSS` · [Repositório](https://github.com/tharciosantos/lista-mercado)
 - **[Crypto Dashboard](https://crypto-dashboard-five-sandy.vercel.app/)** — painel financeiro com a API CoinGecko e *fallback* resiliente contra *rate limit*. `Next.js` · `React` · `Tailwind CSS` · [Repositório](https://github.com/tharciosantos/crypto-dashboard)
 
@@ -87,11 +88,12 @@ Gerenciador de links com perfil público compartilhável, front-end SPA e API RE
 
 - **Front-end:** React, Next.js, TypeScript, JavaScript, Tailwind CSS, Vite, TanStack Query
 - **Back-end:** Node.js, Express, APIs REST, Prisma, NextAuth.js, JWT, Zod
-- **Banco de dados:** PostgreSQL, SQL, MongoDB, Supabase
+- **Banco de dados:** PostgreSQL, SQL, MongoDB, Supabase, Upstash Redis
 - **Testes e entrega:** Vitest, Testing Library, Cypress, Supertest, Git, GitHub Actions, Vercel
+- **Processo e IA:** Scrum/Kanban, IA aplicada ao desenvolvimento (revisão de código e validação via testes/CI)
 
 ## Formação e contato
 
-- **Formação:** Análise e Desenvolvimento de Sistemas — Anhanguera (4º semestre, conclusão prevista para jul/2027)
+- **Formação:** Análise e Desenvolvimento de Sistemas — Anhanguera (5º semestre, conclusão prevista para jul/2027)
 - **Localização:** Caeté, região metropolitana de Belo Horizonte (MG)
 - **Contato:** [tharciosantos09@gmail.com](mailto:tharciosantos09@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tharcio-santos-dev/) · [Portfólio](https://tharcio-portfolio.vercel.app)
