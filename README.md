@@ -4,8 +4,8 @@
   <p><code>TypeScript</code> · <code>React</code> · <code>Next.js</code> · <code>Node.js</code> · <code>PostgreSQL</code></p>
 
   <p>
-    Construo aplicações web com controle de acesso, banco de dados relacional e testes automatizados.<br/>
-    Trago base de suporte técnico de TI e controle de manutenção no CCO para diagnosticar causas raiz e transformar rotinas reais em sistemas confiáveis.
+    <strong>Vim da manutenção e do suporte de TI. Hoje construo os sistemas que organizam esse tipo de rotina.</strong><br/>
+    Aplicações web com controle de acesso, banco relacional e testes automatizados.
   </p>
 
   <p>
@@ -19,6 +19,8 @@
 </div>
 
 ## Projetos em destaque
+
+<p align="center">Os dois têm demo com <strong>login em 1 clique</strong>. Pode entrar e testar.</p>
 
 <table>
   <tr>
@@ -39,27 +41,29 @@
   </tr>
 </table>
 
-### [ManutFlow](https://github.com/tharciosantos/manutflow) · Gestão de manutenção e ordens de serviço
-CMMS full stack para controle de ativos, ordens de serviço, SLAs e histórico auditável.
+### [ManutFlow](https://github.com/tharciosantos/manutflow) · Gestão de manutenção industrial
+Saber o que está parado, o que está atrasado e o que já foi feito, sem depender de planilha.
 
-- Controle de acesso validado em camadas na API e no banco (PostgreSQL RLS)
-- 296 testes automatizados (Vitest + Testing Library) rodando no GitHub Actions
+- Equipamentos, ordens de serviço, prazos (SLA) e histórico auditável
+- Acesso validado na API e no banco (PostgreSQL RLS)
+- **306 testes** automatizados (Vitest + Testing Library) no GitHub Actions
 
-`Next.js` · `TypeScript` · `Supabase` · `PostgreSQL`
+`Next.js 16` · `TypeScript` · `Supabase` · `PostgreSQL`
 
-[Demo ao vivo *(login em 1 clique)*](https://manutflow.vercel.app) · [Estudo de caso](https://tharcio-portfolio.vercel.app/projetos/manutflow) · [Repositório](https://github.com/tharciosantos/manutflow)
+**[Testar a demo](https://manutflow.vercel.app)** · [Estudo de caso](https://tharcio-portfolio.vercel.app/projetos/manutflow) · [Código](https://github.com/tharciosantos/manutflow)
 
 ---
 
 ### [HelpFlow](https://github.com/tharciosantos/helpflow) · Service desk multiempresa
-Plataforma de chamados *multi-tenant*, com isolamento de dados entre organizações garantido no servidor.
+Várias empresas no mesmo sistema, sem que o chamado de uma apareça para outra.
 
+- Isolamento entre organizações garantido no servidor (*multi-tenant*)
 - Perfis Cliente e Agente (RBAC *fail-closed*), revogação de sessão e *rate limiting*
-- 331 testes unitários (Vitest) e 55 cenários E2E (Cypress) no GitHub Actions
+- **331 testes** unitários (Vitest) e **55 cenários E2E** (Cypress) no GitHub Actions
 
-`Next.js` · `JavaScript` · `Prisma` · `PostgreSQL` · `NextAuth.js`
+`Next.js` · `JavaScript` · `Prisma` · `PostgreSQL` · `NextAuth.js` · `Zod`
 
-[Demo ao vivo *(login em 1 clique)*](https://helpflow.vercel.app) · [Estudo de caso](https://tharcio-portfolio.vercel.app/projetos/helpflow) · [Repositório](https://github.com/tharciosantos/helpflow)
+**[Testar a demo](https://helpflow.vercel.app)** · [Estudo de caso](https://tharcio-portfolio.vercel.app/projetos/helpflow) · [Código](https://github.com/tharciosantos/helpflow)
 
 ---
 
@@ -78,7 +82,7 @@ Gerenciador de links com perfil público compartilhável, front-end SPA e API RE
 
 <br/>
 
-- **[Portfólio Pessoal](https://tharcio-portfolio.vercel.app)**: estudos de caso interativos, tema claro/escuro, internacionalização PT/EN e 114 testes automatizados. `Next.js` · `TypeScript` · `Tailwind CSS` · `Vitest` · [Repositório](https://github.com/tharciosantos/meu-portfolio)
+- **[Portfólio Pessoal](https://tharcio-portfolio.vercel.app)**: estudos de caso interativos, internacionalização PT/EN e testes automatizados. `Next.js` · `TypeScript` · `Tailwind CSS` · `Vitest` · [Repositório](https://github.com/tharciosantos/meu-portfolio)
 - **[Lista de Mercado PWA](https://lista-mercado-sage.vercel.app/)**: aplicação *offline-first* (Service Worker) com autocategorização de 220 itens e exportação formatada para WhatsApp. `React` · `Vite` · `PWA` · `Tailwind CSS` · [Repositório](https://github.com/tharciosantos/lista-mercado)
 - **[Crypto Dashboard](https://crypto-dashboard-five-sandy.vercel.app/)**: painel financeiro com a API CoinGecko e *fallback* resiliente contra *rate limit*. `Next.js` · `React` · `Tailwind CSS` · [Repositório](https://github.com/tharciosantos/crypto-dashboard)
 
@@ -86,11 +90,13 @@ Gerenciador de links com perfil público compartilhável, front-end SPA e API RE
 
 ## Tecnologias
 
-- **Front-end:** React, Next.js, TypeScript, JavaScript, Tailwind CSS, Vite, TanStack Query
-- **Back-end:** Node.js, Express, APIs REST, Prisma, NextAuth.js, JWT, Zod
-- **Banco de dados:** PostgreSQL, SQL, MongoDB, Supabase, Upstash Redis
-- **Testes e entrega:** Vitest, Testing Library, Cypress, Supertest, Git, GitHub Actions, Vercel
-- **Processo e IA:** Scrum/Kanban, IA aplicada ao desenvolvimento (revisão de código e validação via testes/CI)
+| Área | Ferramentas |
+|---|---|
+| **Front-end** | React, Next.js, TypeScript, JavaScript, Tailwind CSS, Vite, TanStack Query |
+| **Back-end** | Node.js, Express, APIs REST, Prisma, NextAuth.js, JWT, Zod |
+| **Dados** | PostgreSQL, Supabase, MongoDB, Upstash Redis |
+| **Testes e entrega** | Vitest, Testing Library, Cypress, Supertest, Git, GitHub Actions, Vercel |
+| **Processo** | Scrum/Kanban; IA na revisão de código, com validação por testes e CI |
 
 ## Formação e contato
 
