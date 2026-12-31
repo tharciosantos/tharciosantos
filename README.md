@@ -26,11 +26,11 @@ Várias empresas no mesmo sistema, sem que o chamado de uma apareça para outra.
 
 <p align="center"><a href="https://helpflow.vercel.app"><img width="640" src="https://raw.githubusercontent.com/tharciosantos/helpflow/main/docs/screenshots/04-dashboard-empresa-ti.png" alt="Dashboard do HelpFlow na visão Empresa / TI" /></a></p>
 
-Entre como **Funcionário** para ver seus chamados. Depois, compare com a fila de **Empresa / TI**. O servidor verifica a organização e o perfil de acesso a cada chamado.
+Entre como **Funcionário** para ver seus chamados. Depois, compare com a fila de **Empresa / TI**. O servidor verifica a organização e o perfil de acesso a cada chamado, com *rate limiting* via Upstash Redis.
 
 331 testes unitários e 55 cenários E2E cobrem os fluxos do sistema.
 
-`Next.js` · `JavaScript` · `Prisma` · `PostgreSQL` · `NextAuth.js` · `Zod`
+`Next.js` · `JavaScript` · `Prisma` · `PostgreSQL` · `NextAuth.js` · `Zod` · `Upstash Redis`
 
 **[Testar a demo](https://helpflow.vercel.app)** · [Estudo de caso](https://tharcio-portfolio.vercel.app/projetos/helpflow) · [Código](https://github.com/tharciosantos/helpflow)
 
@@ -46,21 +46,24 @@ Entre como **Gestor** e compare os prazos das ordens de serviço com o históric
 
 306 testes automatizados com Vitest e Testing Library.
 
-`Next.js 16` · `TypeScript` · `Supabase` · `PostgreSQL`
+`Next.js` · `TypeScript` · `Supabase` · `PostgreSQL`
 
 **[Testar a demo](https://manutflow.vercel.app)** · [Estudo de caso](https://tharcio-portfolio.vercel.app/projetos/manutflow) · [Código](https://github.com/tharciosantos/manutflow)
 
 ---
 
 ### [DevLinks](https://github.com/tharciosantos/devlinks-web) · Agregador de links full stack
-Crie uma página pública com seus links. A interface e a API REST ficam em repositórios separados. Após um período de inatividade, o primeiro acesso à demonstração pode levar de 20 a 30 segundos.
+
+Crie uma página pública com seus links, com interface e API REST em repositórios separados.
 
 - Autenticação JWT, verificação de *ownership*, validação com Zod e upload de avatar via Cloudinary
 - 15 testes de integração na API (Vitest + Supertest + MongoDB Memory Server) e E2E com Cypress no CI
 
 `React` · `Vite` · `Node.js` · `Express` · `MongoDB`
 
-[Demo ao vivo *(login em 1 clique)*](https://devlinks-web-api.vercel.app/) · [Repositório Web](https://github.com/tharciosantos/devlinks-web) · [Repositório API](https://github.com/tharciosantos/devlinks-api)
+**[Testar a demo](https://devlinks-web-api.vercel.app/)** *(login em 1 clique · cold start ~20–30s no primeiro acesso)* · [Repositório Web](https://github.com/tharciosantos/devlinks-web) · [Repositório API](https://github.com/tharciosantos/devlinks-api)
+
+---
 
 <details>
 <summary><strong>Outros projetos publicados</strong></summary>
@@ -85,7 +88,8 @@ Crie uma página pública com seus links. A interface e a API REST ficam em repo
 
 ## Formação e contato
 
-- **Formação:** Análise e Desenvolvimento de Sistemas · Anhanguera (cursando, conclusão prevista para julho de 2027)
-- **Técnico em Mecânica** · Fundação Educacional de Caeté (concluído em 2023)
+- **Formação:**
+  - Análise e Desenvolvimento de Sistemas · Anhanguera *(cursando, conclusão prevista para julho de 2027)*
+  - Técnico em Mecânica · Fundação Educacional de Caeté *(concluído em 2023)*
 - **Localização:** Caeté, região metropolitana de Belo Horizonte (MG)
 - **Contato:** [tharciosantos09@gmail.com](mailto:tharciosantos09@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tharcio-santos-dev/) · [Portfólio](https://tharcio-portfolio.vercel.app)
